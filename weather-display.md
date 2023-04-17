@@ -42,7 +42,7 @@ action:
   - service: esphome.ulanzi_del_screen
     data:
       icon_name: weather_*
-  - service: esphome.ulanzi_icon_screen
+  - service: esphome.ulanzi_add_screen
     data:
       icon_name: weather_{{ trigger.to_state.state | replace("-","_")}}
       text: >-
