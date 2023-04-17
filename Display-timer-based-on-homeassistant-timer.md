@@ -6,7 +6,7 @@
 
 **home assistant automation:**
 
-triggered by the timer start the timer display is refreshed every second
+triggered by the timer start, the timer display is refreshed every second
 
 
 ```yaml
@@ -33,7 +33,7 @@ action:
       text: >-
         {{ (state_attr('timer.eier_timer', 'finishes_at') | as_datetime -
         now()).total_seconds() | int(0) }}
-  - service: esphome.ulanzi_force_icon_screen
+  - service: esphome.ulanzi_force_screen
     data:
       icon_name: timer
   - delay:
