@@ -23,4 +23,4 @@
 
 ## Defective / Broken Ulanzi TC-001?
 
-- [hint to repair](broken-Ulanzi)
+- [Read this](broken-Ulanzi)
