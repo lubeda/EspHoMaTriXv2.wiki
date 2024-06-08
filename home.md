@@ -15,6 +15,7 @@
 - [Ulanzi upside-down](rotate-ULANZI-display-180-degrees)
 - [Problem with own services in the yaml](problem-with-text-as-variable-name)
 - [Display RTL text](rtl-text)
+- [overview of default icons](default_icons.html)
 
 ## Intermediate & Advanced Configuration
 
@@ -24,6 +25,7 @@
 - [Small clock with icon](icon-clock)
 - [Showing graphs on the display](using-graphs)
 - [Replacing text in date and time](time-date-replace)
+- [Solution for RTL text](https://github.com/idodov/bidi)
 
 ## Problems
 
